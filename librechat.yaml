@@ -1,0 +1,36 @@
+# Pancho LibreChat configuration — pancho.humanfornow.ai
+# Pinned to upstream v0.8.9. Keep custom changes minimal.
+version: 1.3.19
+cache: true
+
+projects:
+  maxFiles: 50
+  maxInstructionsLength: 16000
+  maxDescriptionLength: 1000
+
+interface:
+  appTitle: "Pancho"
+  endpointsMenu: true
+  modelSelect: true
+  parameters: true
+  sidePanel: true
+  presets: false
+  multiConvo: true
+
+registration:
+  socialLogins: []
+
+endpoints:
+  agents:
+    recursionLimit: 25
+
+  custom:
+    - name: 'xai'
+      apiKey: '${XAI_API_KEY}'
+      baseURL: 'https://api.x.ai/v1'
+      models:
+        default: ['grok-4.7', 'grok-3-mini']
+        fetch: false
+      titleConvo: true
+      titleModel: 'grok-4.7'
+      modelDisplayLabel: 'xAI'

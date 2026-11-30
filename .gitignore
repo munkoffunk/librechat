@@ -78,12 +78,14 @@ api/tsconfig.json
 #config file
 librechat.yaml
 librechat.yml
+!librechat.yaml
 
 # Environment
 .env*
 my.secrets
 !**/.env.example
 !**/.env.test.example
+!.env.pancho.example
 cache.json
 api/data/
 owner.yml
